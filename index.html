@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d20">
+  <title>Star Dash — Deep Space Run</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Star Dash"><span class="brand-mark">✦</span> STAR DASH</a>
+      <span class="top-note">DEEP SPACE RUN</span>
+    </header>
+
+    <section class="game-card" aria-label="Star Dash game">
+      <div class="hud">
+        <div class="stat"><span class="label">SCORE</span><strong id="score">00000</strong></div>
+        <div class="stat"><span class="label">BEST</span><strong class="cyan" id="best">00000</strong></div>
+        <div class="stat lives-stat"><span class="label">SHIELDS</span><strong class="pink" id="lives">♥ ♥ ♥</strong></div>
+        <div class="stat level-stat"><span class="label">SECTOR</span><strong id="sector">01</strong></div>
+        <button id="sound" class="icon-button" aria-label="Turn sound on" title="Sound">♪</button>
+        <button id="pause" class="icon-button" aria-label="Pause game" title="Pause" disabled>Ⅱ</button>
+      </div>
+
+      <div class="stage-wrap">
+        <canvas id="game" aria-label="Use left and right arrow keys or A and D to steer. Drag on touch screens."></canvas>
+        <div id="overlay" class="overlay">
+          <div class="intro">
+            <div class="orbit"><span>✦</span></div>
+            <p class="eyebrow" id="eyebrow">MISSION 001 · SURVIVE</p>
+            <h1 id="title">Star<br><em>Dash</em></h1>
+            <p class="description" id="description">
+              Pilot through the asteroid field.<br>
+              Collect stars and shield cells.<br>
+              How far can you make it?
+            </p>
+            <button id="start" class="primary">START MISSION <span>→</span></button>
+            <p class="controls">MOVE: ← → / A D / DRAG &nbsp; · &nbsp; PAUSE: P</p>
+          </div>
+        </div>
+        <div id="toast" class="toast" aria-live="polite"></div>
+      </div>
+
+      <footer class="game-footer">
+        <span id="status">SHIP SYSTEMS ONLINE</span>
+        <span class="live-dot"></span>
+        <span class="footer-right">COLLECT ✦ &nbsp; DODGE ☄</span>
+      </footer>
+    </section>
+    <p class="hint">Collect a blue shield cell to restore one shield. Best score saves on this device.</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

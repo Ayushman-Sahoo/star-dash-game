@@ -10,7 +10,7 @@ The game is published with GitHub Pages from this repository's `main` branch.
 
 ## Screenshot
 
-![Star Dash title screen](screenshot.png)
+![Star Dash title screen](star-dash-screenshot.png)
 
 ## How to play
 
